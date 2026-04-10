@@ -1,0 +1,152 @@
+/*navbar styling*/
+.navbar {
+    background-color: #001f4d; /* dark blue */
+    padding: 10px 0;
+}
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: right;
+    gap: 70px; /* space between items */
+    margin: 0;
+    padding: 0;
+    margin-right: 100px;
+}
+.navbar a{
+    text-decoration: none;
+    color:white;
+    font-size: 18px;
+}
+.navbar a:hover{
+    cursor: pointer;
+    text-decoration: underline;
+    color: rgb(173, 171, 168);
+}
+.profile-card{
+    display: flex;                  /* flex container */
+    flex-direction: column;         /* stack children vertically */
+    align-items: center;            /* center horizontally */
+    justify-content: center;        /* center vertically inside card */
+    
+    max-width: 600px;               /* restrict width */
+    margin: 40px auto;              /* center horizontally with space */
+    background: #fff;
+    padding: 30px;
+    
+    border: 4px solid #001f4d;      /* dark blue border */
+    border-radius: 12px;            /* rounded corners */
+    box-shadow: 10px 18px 22px rgba(6, 5, 5, 0.2); /* stronger shadow */
+    
+}
+#avatarImg{
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    size:30px;
+    padding: 10px;
+}
+.details .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;   /* keeps label and value aligned */
+    margin-bottom: 20px;   /* spacing between rows */
+    flex-wrap: nowrap;     /* prevents wrapping to next line */
+}
+
+.details label {
+    flex: 1;               /* label column */
+    font-weight: bold;
+    color: #141313;
+    text-align: right;     /* optional: right-align labels */
+    margin-right: 10px;
+}
+
+.details span {
+    flex: 4;               /* value column */
+    color: #0a0909;
+    text-align: left;
+    white-space: nowrap;   /* stops breaking into two lines */
+    overflow: hidden;
+    text-overflow: ellipsis; /* adds "..." if too long */
+}
+.upload-wrapper,
+#saveBtn,
+.delete {
+    margin: 0; /* remove default spacing */
+}
+
+/* Container for upload + buttons */
+/* Upload row */
+.upload-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 12px;                /* space between Upload button and filename */
+}
+
+/* Upload button */
+#uploadBtn {
+    background-color: #003366;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+#uploadBtn:hover {
+    background-color: #375d82;
+}
+
+/* File name placeholder */
+#fileName {
+    font-size: 14px;
+    color: #555;
+}
+
+/* Button row */
+.button-row {
+    display: flex;
+    justify-content: center;  /* center horizontally */
+    gap: 20px;                /* space between Save and Delete buttons */
+    margin-top: 20px;
+}
+.bottom{
+    margin-top: 20px;
+    gap: 30px;
+}
+/* Save button */
+#saveBtn {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+#saveBtn:disabled {
+    background-color: #aaa;
+    cursor: not-allowed;
+}
+#saveBtn:hover:enabled {
+    background-color: #0056b3;
+}
+
+/* Delete button */
+.delete {
+    background-color: #dc3545;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+.delete:hover {
+    background-color: #a71d2a;
+}
+

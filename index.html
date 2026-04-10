@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <ul>
+            <li><a href="#">User Logout</a></li>
+            <li><a href="#">Settings</a></li>
+        </ul>
+    </nav>
+
+    <section class="profile-card">
+    <div class="avatar">
+        <img id="avatarImg" src="avatar.webp" alt="User Avatar">
+    </div>
+    <h2>Shelly Bhattacharjee</h2>
+    <p class="username">Shelly_2003</p>
+
+    <div class="details">
+        <div class="row">
+            <label>Name</label>
+            <span>Shelly Bhattacharjee
+                <span class="edit" onclick="enableEdit('username')">&#9998;</span></span>
+        </div>
+        <div class="row">
+            <label>Email:</label>
+            <span>shelly03@gmail.com <span class="edit" onclick="enableEdit('email')">&#9998;</span></span>
+        </div>
+        <div class="row">
+            <label>Contact:</label>
+            <span>9832567883<span class="edit" onclick="enableEdit('contact')">&#9998;</span></span>
+        </div>
+        <div class="row">
+            <label>Address:</label>
+            <span>Durgapur<span class="edit" onclick="enableEdit('contact')">&#9998;</span></span>
+        </div>
+        
+    </div>
+
+    <!-- Action buttons -->
+    <div class="actions">
+
+        <div class="bottom">
+            <button id="saveBtn" onclick="saveChanges()" disabled>💾 Save Changes</button>
+            <button class="delete">Delete Account</button>
+        </div>
+    </div>
+    
+    
+    
+
+
+</section>
+
+</body>
+</html>
