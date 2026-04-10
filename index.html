@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Incident Reporter</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <i class="fas fa-exclamation-triangle"></i> Incident Reporter
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#upload-section" class="nav-link">Report</a></li>
+                <li><a href="#posts-section" class="nav-link">Posts</a></li>
+                <li><a href="admin.html" class="nav-link">Admin</a></li>
+                <li><a href="profile.html" class="nav-link">Profile</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Upload Section -->
+    <section id="upload-section" class="upload-section">
+        <div class="container">
+            <h1>Report an Incident</h1>
+            <div class="upload-card">
+                <form id="incidentForm">
+                    <!-- Image Upload -->
+                    <div class="form-group">
+                        <label for="imageInput">
+                            <i class="fas fa-image"></i> Upload Image
+                        </label>
+                        <input type="file" id="imageInput" accept="image/*" required>
+                        <div id="imagePreview" class="image-preview"></div>
+                    </div>
+
+                    <!-- Description -->
+                    <div class="form-group">
+                        <label for="description">
+                            <i class="fas fa-pen"></i> Description
+                        </label>
+                        <textarea id="description" placeholder="Describe what incident happened..." required></textarea>
+                    </div>
+
+                    <!-- Map -->
+                    <div class="form-group">
+                        <label for="map">
+                            <i class="fas fa-map-marker-alt"></i> Select Location on Map
+                        </label>
+                        <div id="map" class="map-container"></div>
+                        <div class="location-info">
+                            <p>Latitude: <span id="latitude">-</span></p>
+                            <p>Longitude: <span id="longitude">-</span></p>
+                        </div>
+                    </div>
+
+                    <!-- Tags -->
+                    <div class="form-group">
+                        <label for="tags">
+                            <i class="fas fa-tags"></i> Tags (comma separated)
+                        </label>
+                        <input type="text" id="tags" placeholder="e.g., fire, accident, flood, medical...">
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-paper-plane"></i> Submit Report
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Posts Section -->
+    <section id="posts-section" class="posts-section">
+        <div class="container">
+            <h1>Incident Reports</h1>
+            <div id="postsContainer" class="posts-container">
+                <!-- Posts will be dynamically added here -->
+            </div>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
