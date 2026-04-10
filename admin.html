@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saviour Admin Dashboard</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">Saviour Admin</div>
+        <nav>
+            <a href="#" class="nav-link active" onclick="showTab(event, 'reports')">Reports</a>
+            <a href="#" class="nav-link" onclick="showTab(event, 'users')">Users</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <!-- Dashboard Overview -->
+        <section class="overview">
+            <div class="card">
+                <h3>Total Reports</h3>
+                <p id="total-reports">0</p>
+            </div>
+            <div class="card">
+                <h3>Total Users</h3>
+                <p id="total-users">0</p>
+            </div>
+        </section>
+
+        <!-- Reports Tab -->
+        <section id="reports" class="tab-content active-tab">
+            <h2>Manage Reports</h2>
+            <div class="search-container">
+                <input type="text" id="reports-search" placeholder="Search reports...">
+                <button onclick="searchReports()">Search</button>
+            </div>
+            <div class="table-container">
+                <table id="reports-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Author</th>
+                            <th>Description</th>
+                            <th>Location</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="reports-body">
+                        <!-- Populated by JS -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Users Tab -->
+        <section id="users" class="tab-content">
+            <h2>Manage Users</h2>
+            <div class="search-container">
+                <input type="text" id="users-search" placeholder="Search users...">
+                <button onclick="searchUsers()">Search</button>
+            </div>
+            <div class="table-container">
+                <table id="users-table">
+                    <thead>
+                        <tr>
+                            <th>User ID</th>
+                            <th>Name</th>
+                            <th>Username</th>
+                            <th>Email</th>
+                            <th>Account Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="users-body">
+                        <!-- Populated by JS -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="admin.js"></script>
+</body>
+</html>
